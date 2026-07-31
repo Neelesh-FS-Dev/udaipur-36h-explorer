@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Unbounded:wght@700;800;900&display=swap');
+
+:root {
+  --text: #1a1e29;
+  --text-h: #000000;
+  --bg: #f9f5eb; /* Soft Warm Cream */
+  --border: #121212; /* Solid black border */
+  --accent: #8228ef; /* Neon Purple */
+  --accent-secondary: #ff3366; /* Hot Pink */
+  --accent-neon: #3cd070; /* Neon Mint */
+  --card-bg: #ffffff;
+  --pill-bg: #f0e6d2;
+  --shadow: 6px 6px 0px #121212;
+  --shadow-hover: 9px 9px 0px #121212;
+  
+  --sans: 'Lexend', system-ui, -apple-system, sans-serif;
+  --heading: 'Unbounded', sans-serif;
+  --mono: ui-monospace, monospace;
+
+  font: 15px/160% var(--sans);
+  letter-spacing: -0.2px;
+  color: var(--text);
+  background: var(--bg);
+  box-sizing: border-box;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e2e8f0;
+    --text-h: #ffffff;
+    --bg: #0d0e15; /* Obsidian Black */
+    --border: #ffffff;
+    --accent: #b066ff;
+    --accent-secondary: #ff5e89;
+    --accent-neon: #3cd070;
+    --card-bg: #161824;
+    --pill-bg: #22263a;
+    --shadow: 6px 6px 0px #ffffff;
+    --shadow-hover: 9px 9px 0px #ffffff;
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading);
+  font-weight: 800;
+  color: var(--text-h);
+  margin-top: 0;
+  letter-spacing: -0.5px;
+}
+
+h1 {
+  font-size: 3rem;
+  line-height: 1.1;
+  @media (max-width: 768px) {
+    font-size: 2rem;
+  }
+}
+
+h2 {
+  font-size: 1.8rem;
+  line-height: 1.2;
+  @media (max-width: 768px) {
+    font-size: 1.5rem;
+  }
+}
+
+p {
+  margin: 0 0 1rem 0;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+/* Custom rounded scrollbars */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+  border-left: 3px solid var(--border);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent-secondary);
+  border: 3px solid var(--border);
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+* {
+  box-sizing: border-box;
+  transition: transform 0.15s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+              box-shadow 0.15s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+              background-color 0.2s ease,
+              border-color 0.2s ease;
+}
